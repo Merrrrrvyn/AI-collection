@@ -1,0 +1,19 @@
+.ai-card {
+  @apply bg-white rounded-md w-72 h-20 flex items-center px-4 cursor-pointer select-none transition-transform duration-300 hover:scale-105 hover:shadow-lg;
+
+  .icon {
+    @apply w-12 h-12;
+  }
+
+  .info {
+    @apply ml-2 w-48;
+
+    .name {
+      @apply font-bold;
+    }
+
+    .description {
+      @apply mt-1 whitespace-nowrap overflow-hidden text-ellipsis text-xs text-gray-400;
+    }
+  }
+}

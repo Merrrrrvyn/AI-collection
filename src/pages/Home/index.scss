@@ -1,0 +1,11 @@
+.logo {
+  @apply w-full h-20 flex items-center px-4;
+
+  .image {
+    @apply w-9 aspect-square;
+  }
+
+  .desc {
+    @apply text-slate-100 text-2xl ml-2 font-bold;
+  }
+}

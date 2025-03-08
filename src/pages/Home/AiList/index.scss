@@ -1,0 +1,15 @@
+.ai-list {
+  @apply px-1 py-2;
+
+  .category {
+    @apply mb-14;
+
+    .title {
+      @apply text-base font-bold mb-4  text-gray-700;
+    }
+
+    .list {
+      @apply flex flex-wrap gap-x-8 gap-y-6;
+    }
+  }
+}
